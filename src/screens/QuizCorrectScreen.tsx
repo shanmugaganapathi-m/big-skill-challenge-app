@@ -1,10 +1,10 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import DeviceFrame from '../components/DeviceFrame';
-import PrimaryButton from '../components/PrimaryButton';
-import Card from '../components/Card';
-import Badge from '../components/Badge';
+import { DeviceFrame } from './DeviceFrame';
+import { PrimaryButton } from './PrimaryButton';
+import { Card } from './Card';
+import { Badge } from './Badge';
 
 /**
  * QuizCorrectScreen - ACTUAL DATA VERSION ✅
@@ -97,7 +97,7 @@ export const QuizCorrectScreen: React.FC<QuizCorrectScreenProps> = ({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: tokens.colors.white,
+    backgroundColor: tokens.color.white,
     justifyContent: 'center',
     paddingHorizontal: tokens.spacing.lg,
   },
@@ -107,95 +107,95 @@ const styles = StyleSheet.create({
   },
   checkmark: {
     fontSize: 80,
-    color: tokens.colors.green,
+    color: tokens.color.green,
     marginBottom: tokens.spacing.md,
   },
   title: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   subtitle: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
   },
   pointsContainer: {
     alignItems: 'center',
     paddingVertical: tokens.spacing.lg,
     borderBottomWidth: 1,
-    borderBottomColor: tokens.colors.grayBorder,
+    borderBottomColor: tokens.color.grayBorder,
     marginBottom: tokens.spacing.lg,
   },
   pointsLabel: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     marginBottom: tokens.spacing.sm,
     textTransform: 'uppercase',
-    fontWeight: tokens.fontWeight.bold,
+    fontWeight: tokens.typography.fontWeight.bold,
   },
   pointsValue: {
-    fontSize: tokens.fontSize['3xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.green,
+    fontSize: tokens.typography.fontSize['3xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.green,
     marginBottom: tokens.spacing.xs,
   },
   pointsSubtext: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
   },
   scoreContainer: {
     alignItems: 'center',
     marginBottom: tokens.spacing.lg,
   },
   scoreLabel: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     marginBottom: tokens.spacing.sm,
     textTransform: 'uppercase',
-    fontWeight: tokens.fontWeight.bold,
+    fontWeight: tokens.typography.fontWeight.bold,
   },
   scoreValue: {
-    fontSize: tokens.fontSize['3xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize['3xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.purple,
     marginBottom: tokens.spacing.xs,
   },
   scoreSubtext: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
   },
   progressSection: {
     marginBottom: tokens.spacing.lg,
   },
   progressBar: {
     height: 8,
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     borderRadius: tokens.radius.full,
     overflow: 'hidden',
     marginBottom: tokens.spacing.md,
   },
   progressFill: {
     height: '100%',
-    backgroundColor: tokens.colors.green,
+    backgroundColor: tokens.color.green,
   },
   progressText: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
   },
   motivationBox: {
-    backgroundColor: tokens.colors.purpleLight,
+    backgroundColor: tokens.color.purpleLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginBottom: tokens.spacing.lg,
   },
   motivationText: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.purple,
     fontStyle: 'italic',
     textAlign: 'center',
     lineHeight: 20,

@@ -1,10 +1,10 @@
 import React from 'react';
 import { ScrollView, View, Text, StyleSheet, FlatList } from 'react-native';
 import { tokens } from '../core/tokens';
-import DeviceFrame from '../components/DeviceFrame';
-import Badge from '../components/Badge';
-import Card from '../components/Card';
-import ProgressBar from '../components/ProgressBar';
+import { DeviceFrame } from './DeviceFrame';
+import { Badge } from './Badge';
+import { Card } from './Card';
+import { ProgressBar } from './ProgressBar';
 
 /**
  * ResultsScreen - ACTUAL DATA VERSION ✅
@@ -127,7 +127,7 @@ export const ResultsScreen: React.FC<ResultsScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.colors.white,
+    backgroundColor: tokens.color.white,
     padding: tokens.spacing.lg,
   },
   header: {
@@ -139,22 +139,22 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.md,
   },
   title: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   subtitle: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
     lineHeight: 22,
   },
   summaryTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.lg,
     textTransform: 'uppercase',
   },
@@ -163,25 +163,25 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingVertical: tokens.spacing.md,
     borderBottomWidth: 1,
-    borderBottomColor: tokens.colors.grayBorder,
+    borderBottomColor: tokens.color.grayBorder,
   },
   statLabel: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
-    fontWeight: tokens.fontWeight.semibold,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
+    fontWeight: tokens.typography.fontWeight.semibold,
   },
   statValue: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textPrimary,
-    fontWeight: tokens.fontWeight.bold,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textPrimary,
+    fontWeight: tokens.typography.fontWeight.bold,
   },
   progressContainer: {
     marginTop: tokens.spacing.lg,
   },
   leaderboardTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.lg,
     textTransform: 'uppercase',
   },
@@ -195,63 +195,63 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   rankNumber: {
-    fontSize: tokens.fontSize.sm,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textSecondary,
   },
   leaderboardContent: {
     flex: 1,
   },
   leaderboardName: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.textSecondary,
   },
   yourName: {
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.purple,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.purple,
   },
   leaderboardScore: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.purple,
   },
   separator: {
     height: 1,
-    backgroundColor: tokens.colors.grayBorder,
+    backgroundColor: tokens.color.grayBorder,
   },
   prizeBox: {
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     alignItems: 'center',
   },
   prizeTitle: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     marginBottom: tokens.spacing.sm,
   },
   prizeName: {
-    fontSize: tokens.fontSize.lg,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.lg,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.xs,
   },
   prizeValue: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.gold,
-    fontWeight: tokens.fontWeight.bold,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.gold,
+    fontWeight: tokens.typography.fontWeight.bold,
   },
   nextStepsTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.md,
     textTransform: 'uppercase',
   },
   nextStepsText: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     lineHeight: 20,
   },
 });

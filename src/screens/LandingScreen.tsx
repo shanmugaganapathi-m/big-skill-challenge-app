@@ -1,10 +1,10 @@
 import React from 'react';
 import { ScrollView, View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { tokens } from '../core/tokens';
-import DeviceFrame from '../components/DeviceFrame';
-import PrimaryButton from '../components/PrimaryButton';
-import Card from '../components/Card';
-import Badge from '../components/Badge';
+import { DeviceFrame } from './DeviceFrame';
+import { PrimaryButton } from './PrimaryButton';
+import { Card } from './Card';
+import { Badge } from './Badge';
 
 /**
  * LandingScreen - ACTUAL DATA VERSION ✅
@@ -237,7 +237,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({ onNavigate }) => {
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.colors.white,
+    backgroundColor: tokens.color.white,
     paddingHorizontal: tokens.spacing.lg,
   },
   header: {
@@ -246,15 +246,15 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   logo: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.purple,
     marginBottom: tokens.spacing.xs,
     textAlign: 'center',
   },
   poweredBy: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
   },
   prizeHeroSection: {
@@ -262,14 +262,14 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   prizeHeading: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.purple,
     marginBottom: tokens.spacing.md,
   },
   carsPlaceholder: {
     height: 150,
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     borderRadius: tokens.radius.lg,
     justifyContent: 'center',
     alignItems: 'center',
@@ -291,25 +291,25 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   prizeLabel: {
-    fontSize: tokens.fontSize.sm,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textSecondary,
     marginBottom: tokens.spacing.sm,
     textTransform: 'uppercase',
   },
   prizeAmount: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.purple,
     marginBottom: tokens.spacing.md,
   },
   crore: {
-    fontSize: tokens.fontSize.base,
+    fontSize: tokens.typography.fontSize.base,
   },
   carImagePlaceholder: {
     width: 80,
     height: 60,
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     borderRadius: tokens.radius.md,
     justifyContent: 'center',
     alignItems: 'center',
@@ -319,24 +319,24 @@ const styles = StyleSheet.create({
     fontSize: 40,
   },
   carModel: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
-    fontWeight: tokens.fontWeight.semibold,
+    fontWeight: tokens.typography.fontWeight.semibold,
   },
   ctaContainer: {
     marginVertical: tokens.spacing.lg,
   },
   fineText: {
-    fontSize: tokens.fontSize.xs,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.xs,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
     marginTop: tokens.spacing.sm,
   },
   brandsTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.lg,
     textAlign: 'center',
   },
@@ -355,22 +355,22 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.sm,
   },
   brandName: {
-    fontSize: tokens.fontSize.xs,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.xs,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
-    fontWeight: tokens.fontWeight.semibold,
+    fontWeight: tokens.typography.fontWeight.semibold,
   },
   journeyTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.lg,
     textAlign: 'center',
   },
   phaseTitle: {
-    fontSize: tokens.fontSize.sm,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textSecondary,
     marginBottom: tokens.spacing.md,
     textTransform: 'uppercase',
   },
@@ -383,27 +383,27 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: tokens.radius.full,
-    backgroundColor: tokens.colors.purple,
+    backgroundColor: tokens.color.purple,
     justifyContent: 'center',
     alignItems: 'center',
   },
   stepNumberText: {
-    color: tokens.colors.white,
-    fontWeight: tokens.fontWeight.black,
-    fontSize: tokens.fontSize.base,
+    color: tokens.color.white,
+    fontWeight: tokens.typography.fontWeight.black,
+    fontSize: tokens.typography.fontSize.base,
   },
   stepContent: {
     flex: 1,
   },
   stepTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.xs,
   },
   stepDesc: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
   },
   aiHeader: {
     alignItems: 'center',
@@ -414,11 +414,11 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.sm,
   },
   aiTitle: {
-    fontSize: tokens.fontSize.lg,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.lg,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     textAlign: 'center',
-    lineHeight: tokens.fontSize.lg * 1.25,
+    lineHeight: tokens.typography.lineHeight.tight * tokens.typography.fontSize.lg,
   },
   aiGrid: {
     flexDirection: 'row',
@@ -433,22 +433,22 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.sm,
   },
   aiLabel: {
-    fontSize: tokens.fontSize.xs,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.xs,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
-    fontWeight: tokens.fontWeight.semibold,
+    fontWeight: tokens.typography.fontWeight.semibold,
   },
   winnerCar: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     textAlign: 'center',
     marginBottom: tokens.spacing.md,
   },
   winnerImagePlaceholder: {
     width: 80,
     height: 80,
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     borderRadius: tokens.radius.full,
     justifyContent: 'center',
     alignItems: 'center',
@@ -459,15 +459,15 @@ const styles = StyleSheet.create({
     fontSize: 40,
   },
   winnerPrize: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.gold,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.gold,
     textAlign: 'center',
     marginBottom: tokens.spacing.md,
   },
   winnerCarImagePlaceholder: {
     height: 100,
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     borderRadius: tokens.radius.lg,
     justifyContent: 'center',
     alignItems: 'center',
@@ -477,27 +477,27 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   countdownLabel: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.md,
   },
   countdown: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.purple,
     marginBottom: tokens.spacing.lg,
     fontFamily: 'monospace',
   },
   signInButton: {
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
-    backgroundColor: tokens.colors.purple,
+    backgroundColor: tokens.color.purple,
     borderRadius: tokens.radius.full,
   },
   signInText: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.white,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.white,
   },
 });

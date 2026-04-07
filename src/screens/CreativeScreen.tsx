@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { ScrollView, View, Text, StyleSheet, ActivityIndicator } from 'react-native';
 import { tokens } from '../core/tokens';
-import DeviceFrame from '../components/DeviceFrame';
-import PrimaryButton from '../components/PrimaryButton';
-import InputField from '../components/InputField';
-import Card from '../components/Card';
-import Toast from '../components/Toast';
+import { DeviceFrame } from './DeviceFrame';
+import { PrimaryButton } from './PrimaryButton';
+import { InputField } from './InputField';
+import { Card } from './Card';
+import { Toast } from './Toast';
 
 /**
  * CreativeScreen - ACTUAL DATA VERSION ✅
@@ -145,7 +145,7 @@ export const CreativeScreen: React.FC<CreativeScreenProps> = ({
           {/* Loading Indicator */}
           {isLoading && (
             <View style={styles.loadingContainer}>
-              <ActivityIndicator size="large" color={tokens.colors.purple} />
+              <ActivityIndicator size="large" color={tokens.color.purple} />
               <Text style={styles.loadingText}>Submitting to judges...</Text>
             </View>
           )}
@@ -165,7 +165,7 @@ export const CreativeScreen: React.FC<CreativeScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.colors.white,
+    backgroundColor: tokens.color.white,
     padding: tokens.spacing.lg,
   },
   header: {
@@ -173,72 +173,72 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.lg,
   },
   phaseLabel: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.purple,
     marginBottom: tokens.spacing.sm,
     textTransform: 'uppercase',
   },
   title: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   subtitle: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
   },
   instructionTitle: {
-    fontSize: tokens.fontSize.lg,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.lg,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.md,
   },
   instructionBox: {
-    backgroundColor: tokens.colors.purpleLight,
+    backgroundColor: tokens.color.purpleLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginBottom: tokens.spacing.lg,
   },
   instruction: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.textPrimary,
     lineHeight: 22,
   },
   prizeHighlight: {
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.purple,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.purple,
   },
   inputContainer: {
     marginBottom: tokens.spacing.lg,
   },
   label: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.semibold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.semibold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.sm,
   },
   textarea: {
     borderWidth: 1,
-    borderColor: tokens.colors.grayBorder,
+    borderColor: tokens.color.grayBorder,
     borderRadius: tokens.radius.md,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     minHeight: 120,
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     justifyContent: 'flex-start',
   },
   textareaError: {
-    borderColor: tokens.colors.redBrand,
-    backgroundColor: tokens.colors.grayLight,
+    borderColor: tokens.color.redBrand,
+    backgroundColor: tokens.color.grayLight,
   },
   textareaPlaceholder: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.textSecondary,
     lineHeight: 20,
   },
   countContainer: {
@@ -246,24 +246,24 @@ const styles = StyleSheet.create({
     alignItems: 'flex-end',
   },
   countText: {
-    fontSize: tokens.fontSize.xs,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.xs,
+    color: tokens.color.textSecondary,
   },
   countError: {
-    color: tokens.colors.redBrand,
-    fontWeight: tokens.fontWeight.bold,
+    color: tokens.color.redBrand,
+    fontWeight: tokens.typography.fontWeight.bold,
   },
   tipsContainer: {
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginBottom: tokens.spacing.lg,
   },
   tipsTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.md,
   },
   tipItem: {
@@ -272,13 +272,13 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.sm,
   },
   tipBullet: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.purple,
-    fontWeight: tokens.fontWeight.bold,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.purple,
+    fontWeight: tokens.typography.fontWeight.bold,
   },
   tipText: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     flex: 1,
     lineHeight: 20,
   },
@@ -290,8 +290,8 @@ const styles = StyleSheet.create({
     paddingVertical: tokens.spacing.lg,
   },
   loadingText: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     marginTop: tokens.spacing.md,
   },
 });

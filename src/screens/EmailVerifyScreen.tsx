@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { ScrollView, View, Text, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import DeviceFrame from '../components/DeviceFrame';
-import PrimaryButton from '../components/PrimaryButton';
-import InputField from '../components/InputField';
-import ProgressBar from '../components/ProgressBar';
-import Card from '../components/Card';
-import Toast from '../components/Toast';
+import { DeviceFrame } from './DeviceFrame';
+import { PrimaryButton } from './PrimaryButton';
+import { InputField } from './InputField';
+import { ProgressBar } from './ProgressBar';
+import { Card } from './Card';
+import { Toast } from './Toast';
 
 /**
  * EmailVerifyScreen - ACTUAL DATA VERSION ✅
@@ -162,7 +162,7 @@ export const EmailVerifyScreen: React.FC<EmailVerifyScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.colors.white,
+    backgroundColor: tokens.color.white,
     padding: tokens.spacing.lg,
   },
   header: {
@@ -174,30 +174,30 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.md,
   },
   title: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   message: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
     marginBottom: tokens.spacing.lg,
     lineHeight: 24,
   },
   emailBox: {
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginBottom: tokens.spacing.lg,
   },
   emailText: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.semibold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.semibold,
+    color: tokens.color.textPrimary,
     textAlign: 'center',
   },
   buttonContainer: {
@@ -207,28 +207,28 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingVertical: tokens.spacing.lg,
     borderTopWidth: 1,
-    borderTopColor: tokens.colors.grayBorder,
+    borderTopColor: tokens.color.grayBorder,
   },
   resendLabel: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     marginBottom: tokens.spacing.sm,
   },
   resendTimer: {
-    fontSize: tokens.fontSize.sm,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize.sm,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.purple,
   },
   infoBox: {
-    backgroundColor: tokens.colors.purpleLight,
+    backgroundColor: tokens.color.purpleLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginTop: tokens.spacing.lg,
   },
   infoText: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.purple,
     textAlign: 'center',
   },
 });

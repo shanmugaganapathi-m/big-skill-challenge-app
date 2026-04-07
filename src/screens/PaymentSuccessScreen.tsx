@@ -1,9 +1,9 @@
 import React from 'react';
 import { ScrollView, View, Text, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import DeviceFrame from '../components/DeviceFrame';
-import PrimaryButton from '../components/PrimaryButton';
-import Card from '../components/Card';
+import { DeviceFrame } from './DeviceFrame';
+import { PrimaryButton } from './PrimaryButton';
+import { Card } from './Card';
 
 /**
  * PaymentSuccessScreen - ACTUAL DATA VERSION ✅
@@ -133,7 +133,7 @@ export const PaymentSuccessScreen: React.FC<PaymentSuccessScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.colors.white,
+    backgroundColor: tokens.color.white,
     padding: tokens.spacing.lg,
   },
   header: {
@@ -145,28 +145,28 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.md,
   },
   statusTitle: {
-    fontSize: tokens.fontSize.lg,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.lg,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   subtitle: {
-    fontSize: tokens.fontSize['2xl'],
-    fontWeight: tokens.fontWeight.black,
-    color: tokens.colors.purple,
+    fontSize: tokens.typography.fontSize['2xl'],
+    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.color.purple,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   message: {
-    fontSize: tokens.fontSize.base,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.base,
+    color: tokens.color.textSecondary,
     textAlign: 'center',
   },
   receiptTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.lg,
     textTransform: 'uppercase',
   },
@@ -175,22 +175,22 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingVertical: tokens.spacing.md,
     borderBottomWidth: 1,
-    borderBottomColor: tokens.colors.grayBorder,
+    borderBottomColor: tokens.color.grayBorder,
   },
   receiptLabel: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
-    fontWeight: tokens.fontWeight.semibold,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
+    fontWeight: tokens.typography.fontWeight.semibold,
   },
   receiptValue: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textPrimary,
-    fontWeight: tokens.fontWeight.bold,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textPrimary,
+    fontWeight: tokens.typography.fontWeight.bold,
   },
   nextStepsTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.lg,
     textTransform: 'uppercase',
   },
@@ -203,43 +203,43 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: tokens.radius.full,
-    backgroundColor: tokens.colors.purple,
+    backgroundColor: tokens.color.purple,
     justifyContent: 'center',
     alignItems: 'center',
   },
   stepNumberText: {
-    color: tokens.colors.white,
-    fontWeight: tokens.fontWeight.black,
-    fontSize: tokens.fontSize.base,
+    color: tokens.color.white,
+    fontWeight: tokens.typography.fontWeight.black,
+    fontSize: tokens.typography.fontSize.base,
   },
   stepContent: {
     flex: 1,
   },
   stepTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.xs,
   },
   stepDesc: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
   },
   importantBox: {
-    backgroundColor: tokens.colors.grayLight,
+    backgroundColor: tokens.color.grayLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
   },
   importantTitle: {
-    fontSize: tokens.fontSize.base,
-    fontWeight: tokens.fontWeight.bold,
-    color: tokens.colors.textPrimary,
+    fontSize: tokens.typography.fontSize.base,
+    fontWeight: tokens.typography.fontWeight.bold,
+    color: tokens.color.textPrimary,
     marginBottom: tokens.spacing.sm,
   },
   importantText: {
-    fontSize: tokens.fontSize.sm,
-    color: tokens.colors.textSecondary,
+    fontSize: tokens.typography.fontSize.sm,
+    color: tokens.color.textSecondary,
     lineHeight: 20,
   },
   buttonContainer: {
