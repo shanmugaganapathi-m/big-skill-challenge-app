@@ -1,10 +1,10 @@
 import React from 'react';
 import { ScrollView, View, Text, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import { DeviceFrame } from './DeviceFrame';
-import { PrimaryButton } from './PrimaryButton';
-import { Badge } from './Badge';
-import { Card } from './Card';
+import DeviceFrame from '../components/DeviceFrame';
+import PrimaryButton from '../components/PrimaryButton';
+import Badge from '../components/Badge';
+import Card from '../components/Card';
 
 /**
  * EntryAcceptedScreen - ACTUAL DATA VERSION ✅
@@ -134,7 +134,7 @@ export const EntryAcceptedScreen: React.FC<EntryAcceptedScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.color.white,
+    backgroundColor: tokens.colors.white,
     padding: tokens.spacing.lg,
   },
   header: {
@@ -146,21 +146,21 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.md,
   },
   title: {
-    fontSize: tokens.typography.fontSize['2xl'],
-    fontWeight: tokens.typography.fontWeight.black,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize['2xl'],
+    fontWeight: tokens.fontWeight.black,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   subtitle: {
-    fontSize: tokens.typography.fontSize.base,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.base,
+    color: tokens.colors.textSecondary,
     textAlign: 'center',
   },
   detailsTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.lg,
     textTransform: 'uppercase',
   },
@@ -169,25 +169,25 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingVertical: tokens.spacing.md,
     borderBottomWidth: 1,
-    borderBottomColor: tokens.color.grayBorder,
+    borderBottomColor: tokens.colors.grayBorder,
   },
   detailLabel: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
-    fontWeight: tokens.typography.fontWeight.semibold,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
+    fontWeight: tokens.fontWeight.semibold,
   },
   detailValue: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textPrimary,
-    fontWeight: tokens.typography.fontWeight.bold,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textPrimary,
+    fontWeight: tokens.fontWeight.bold,
   },
   statusBadgeContainer: {
     alignItems: 'flex-end',
   },
   nextStepsTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.lg,
     textTransform: 'uppercase',
   },
@@ -200,44 +200,44 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: tokens.radius.full,
-    backgroundColor: tokens.color.purple,
+    backgroundColor: tokens.colors.purple,
     justifyContent: 'center',
     alignItems: 'center',
   },
   stepNumberText: {
-    color: tokens.color.white,
-    fontWeight: tokens.typography.fontWeight.black,
-    fontSize: tokens.typography.fontSize.base,
+    color: tokens.colors.white,
+    fontWeight: tokens.fontWeight.black,
+    fontSize: tokens.fontSize.base,
   },
   stepContent: {
     flex: 1,
   },
   stepTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.xs,
   },
   stepDesc: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
     lineHeight: 20,
   },
   infoBox: {
-    backgroundColor: tokens.color.grayLight,
+    backgroundColor: tokens.colors.grayLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
   },
   infoTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.sm,
   },
   infoText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
     lineHeight: 20,
   },
   buttonContainer: {

@@ -1,10 +1,10 @@
 import React from 'react';
 import { ScrollView, View, Text, StyleSheet, FlatList, TouchableOpacity } from 'react-native';
 import { tokens } from '../core/tokens';
-import { DeviceFrame } from './DeviceFrame';
-import { Card } from './Card';
-import { PrimaryButton } from './PrimaryButton';
-import { ProgressBar } from './ProgressBar';
+import DeviceFrame from '../components/DeviceFrame';
+import Card from '../components/Card';
+import PrimaryButton from '../components/PrimaryButton';
+import ProgressBar from '../components/ProgressBar';
 
 /**
  * DashboardScreen - ACTUAL DATA VERSION ✅
@@ -158,7 +158,7 @@ export const DashboardScreen: React.FC<DashboardScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.color.white,
+    backgroundColor: tokens.colors.white,
     padding: tokens.spacing.lg,
   },
   profileHeader: {
@@ -170,27 +170,27 @@ const styles = StyleSheet.create({
     width: 60,
     height: 60,
     borderRadius: tokens.radius.full,
-    backgroundColor: tokens.color.purple,
+    backgroundColor: tokens.colors.purple,
     justifyContent: 'center',
     alignItems: 'center',
   },
   avatarText: {
-    color: tokens.color.white,
-    fontSize: tokens.typography.fontSize['2xl'],
-    fontWeight: tokens.typography.fontWeight.black,
+    color: tokens.colors.white,
+    fontSize: tokens.fontSize['2xl'],
+    fontWeight: tokens.fontWeight.black,
   },
   profileInfo: {
     flex: 1,
   },
   profileName: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.xs,
   },
   profileEmail: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
   },
   statsGrid: {
     flexDirection: 'row',
@@ -198,24 +198,24 @@ const styles = StyleSheet.create({
     marginVertical: tokens.spacing.lg,
   },
   statValue: {
-    fontSize: tokens.typography.fontSize['2xl'],
-    fontWeight: tokens.typography.fontWeight.black,
-    color: tokens.color.purple,
+    fontSize: tokens.fontSize['2xl'],
+    fontWeight: tokens.fontWeight.black,
+    color: tokens.colors.purple,
     marginBottom: tokens.spacing.xs,
   },
   statLabel: {
-    fontSize: tokens.typography.fontSize.xs,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.xs,
+    color: tokens.colors.textSecondary,
     textTransform: 'uppercase',
-    fontWeight: tokens.typography.fontWeight.bold,
+    fontWeight: tokens.fontWeight.bold,
   },
   section: {
     marginVertical: tokens.spacing.lg,
   },
   sectionTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.md,
     textTransform: 'uppercase',
   },
@@ -225,19 +225,19 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.md,
   },
   entryCompetition: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.xs,
   },
   entryId: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
   },
   statusBadge: {
-    fontSize: tokens.typography.fontSize.xs,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.green,
+    fontSize: tokens.fontSize.xs,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.green,
     backgroundColor: 'rgba(34, 197, 94, 0.1)',
     paddingVertical: tokens.spacing.xs,
     paddingHorizontal: tokens.spacing.sm,
@@ -248,35 +248,35 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
   },
   entryDate: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
   },
   entryScore: {
-    fontSize: tokens.typography.fontSize.sm,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.purple,
+    fontSize: tokens.fontSize.sm,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.purple,
   },
   activityTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.md,
     textTransform: 'uppercase',
   },
   activityItem: {
     paddingVertical: tokens.spacing.md,
     borderBottomWidth: 1,
-    borderBottomColor: tokens.color.grayBorder,
+    borderBottomColor: tokens.colors.grayBorder,
   },
   activityTime: {
-    fontSize: tokens.typography.fontSize.xs,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.xs,
+    color: tokens.colors.textSecondary,
     marginBottom: tokens.spacing.xs,
   },
   activityText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textPrimary,
-    fontWeight: tokens.typography.fontWeight.semibold,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textPrimary,
+    fontWeight: tokens.fontWeight.semibold,
   },
   achievementRow: {
     justifyContent: 'space-between',
@@ -291,10 +291,10 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.sm,
   },
   achievementTitle: {
-    fontSize: tokens.typography.fontSize.xs,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.xs,
+    color: tokens.colors.textSecondary,
     textAlign: 'center',
-    fontWeight: tokens.typography.fontWeight.semibold,
+    fontWeight: tokens.fontWeight.semibold,
   },
   signOutContainer: {
     marginVertical: tokens.spacing.xl,

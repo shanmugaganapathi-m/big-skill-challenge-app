@@ -1,9 +1,9 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import { DeviceFrame } from './DeviceFrame';
-import { PrimaryButton } from './PrimaryButton';
-import { Card } from './Card';
+import DeviceFrame from '../components/DeviceFrame';
+import PrimaryButton from '../components/PrimaryButton';
+import Card from '../components/Card';
 
 /**
  * QuizTimeoutScreen - ACTUAL DATA VERSION ✅
@@ -89,7 +89,7 @@ export const QuizTimeoutScreen: React.FC<QuizTimeoutScreenProps> = ({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: tokens.color.white,
+    backgroundColor: tokens.colors.white,
     justifyContent: 'center',
     paddingHorizontal: tokens.spacing.lg,
   },
@@ -102,52 +102,52 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.md,
   },
   title: {
-    fontSize: tokens.typography.fontSize['2xl'],
-    fontWeight: tokens.typography.fontWeight.black,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize['2xl'],
+    fontWeight: tokens.fontWeight.black,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   subtitle: {
-    fontSize: tokens.typography.fontSize.base,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.base,
+    color: tokens.colors.textSecondary,
     textAlign: 'center',
   },
   answerSection: {
     marginBottom: tokens.spacing.lg,
   },
   answerLabel: {
-    fontSize: tokens.typography.fontSize.sm,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textSecondary,
     marginBottom: tokens.spacing.sm,
     textTransform: 'uppercase',
   },
   answerBox: {
     backgroundColor: 'rgba(34, 197, 94, 0.1)',
     borderWidth: 1,
-    borderColor: tokens.color.green,
+    borderColor: tokens.colors.green,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
   },
   answerValue: {
-    fontSize: tokens.typography.fontSize.lg,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.green,
+    fontSize: tokens.fontSize.lg,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.green,
     textAlign: 'center',
   },
   tipsBox: {
-    backgroundColor: tokens.color.grayLight,
+    backgroundColor: tokens.colors.grayLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginBottom: tokens.spacing.lg,
   },
   tipsTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.md,
   },
   tipItem: {
@@ -156,13 +156,13 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.sm,
   },
   tipBullet: {
-    fontSize: tokens.typography.fontSize.base,
-    color: tokens.color.purple,
-    fontWeight: tokens.typography.fontWeight.bold,
+    fontSize: tokens.fontSize.base,
+    color: tokens.colors.purple,
+    fontWeight: tokens.fontWeight.bold,
   },
   tipText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
     flex: 1,
     lineHeight: 20,
   },

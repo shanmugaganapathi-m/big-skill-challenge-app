@@ -1,9 +1,9 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import { DeviceFrame } from './DeviceFrame';
-import { PrimaryButton } from './PrimaryButton';
-import { Card } from './Card';
+import DeviceFrame from '../components/DeviceFrame';
+import PrimaryButton from '../components/PrimaryButton';
+import Card from '../components/Card';
 
 /**
  * QuizIncorrectScreen - ACTUAL DATA VERSION ✅
@@ -95,7 +95,7 @@ export const QuizIncorrectScreen: React.FC<QuizIncorrectScreenProps> = ({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: tokens.color.white,
+    backgroundColor: tokens.colors.white,
     justifyContent: 'center',
     paddingHorizontal: tokens.spacing.lg,
   },
@@ -105,13 +105,13 @@ const styles = StyleSheet.create({
   },
   xmark: {
     fontSize: 80,
-    color: tokens.color.redBrand,
+    color: tokens.colors.redBrand,
     marginBottom: tokens.spacing.md,
   },
   title: {
-    fontSize: tokens.typography.fontSize['2xl'],
-    fontWeight: tokens.typography.fontWeight.black,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize['2xl'],
+    fontWeight: tokens.fontWeight.black,
+    color: tokens.colors.textPrimary,
     textAlign: 'center',
   },
   comparisonContainer: {
@@ -123,9 +123,9 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   answerLabel: {
-    fontSize: tokens.typography.fontSize.sm,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textSecondary,
     marginBottom: tokens.spacing.sm,
     textTransform: 'uppercase',
   },
@@ -139,52 +139,52 @@ const styles = StyleSheet.create({
   incorrectAnswer: {
     backgroundColor: 'rgba(186, 0, 0, 0.1)',
     borderWidth: 1,
-    borderColor: tokens.color.redBrand,
+    borderColor: tokens.colors.redBrand,
   },
   correctAnswer: {
     backgroundColor: 'rgba(34, 197, 94, 0.1)',
     borderWidth: 1,
-    borderColor: tokens.color.green,
+    borderColor: tokens.colors.green,
   },
   answerValue: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
   },
   explanationBox: {
-    backgroundColor: tokens.color.grayLight,
+    backgroundColor: tokens.colors.grayLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginBottom: tokens.spacing.lg,
   },
   explanationTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.sm,
   },
   explanationText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
     lineHeight: 20,
   },
   nextStepsBox: {
-    backgroundColor: tokens.color.purpleLight,
+    backgroundColor: tokens.colors.purpleLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginBottom: tokens.spacing.lg,
   },
   nextStepsTitle: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.purple,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.purple,
     marginBottom: tokens.spacing.sm,
   },
   nextStepsText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.purple,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.purple,
     lineHeight: 20,
   },
   buttonGroup: {

@@ -6,7 +6,14 @@
       "Bash(sed:*)",
       "Bash(find /outputs/ -name \"*_CORRECTED.tsx\")",
       "Bash(ls /outputs/)",
-      "Bash(grep:*)"
+      "Bash(grep:*)",
+      "Bash(netstat -ano)",
+      "Bash(xargs -I{} taskkill /F /PID {})",
+      "Bash(taskkill /F /PID 28408)",
+      "Bash(npm start:*)",
+      "Bash(cmd /c \"taskkill /F /PID 28408\")",
+      "Bash(CI=1 npx expo start --web)",
+      "Bash(cmd:*)"
     ]
   }
 }

@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { ScrollView, View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import { DeviceFrame } from './DeviceFrame';
-import { PrimaryButton } from './PrimaryButton';
-import { InputField } from './InputField';
-import { Checkbox } from './Checkbox';
-import { ProgressBar } from './ProgressBar';
-import { Card } from './Card';
-import { Toast } from './Toast';
+import DeviceFrame from '../components/DeviceFrame';
+import PrimaryButton from '../components/PrimaryButton';
+import InputField from '../components/InputField';
+import Checkbox from '../components/Checkbox';
+import ProgressBar from '../components/ProgressBar';
+import Card from '../components/Card';
+import Toast from '../components/Toast';
 
 /**
  * RegisterScreen - ACTUAL DATA VERSION ✅
@@ -263,27 +263,27 @@ export const RegisterScreen: React.FC<RegisterScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.color.white,
+    backgroundColor: tokens.colors.white,
     padding: tokens.spacing.lg,
   },
   header: {
     marginBottom: tokens.spacing.lg,
   },
   headerTitle: {
-    fontSize: tokens.typography.fontSize['2xl'],
-    fontWeight: tokens.typography.fontWeight.black,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize['2xl'],
+    fontWeight: tokens.fontWeight.black,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.sm,
   },
   headerSubtitle: {
-    fontSize: tokens.typography.fontSize.base,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.base,
+    color: tokens.colors.textSecondary,
   },
   tabsContainer: {
     flexDirection: 'row',
     marginBottom: tokens.spacing.lg,
     borderBottomWidth: 1,
-    borderBottomColor: tokens.color.grayBorder,
+    borderBottomColor: tokens.colors.grayBorder,
   },
   tab: {
     flex: 1,
@@ -293,26 +293,26 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   tabActive: {
-    borderBottomColor: tokens.color.purple,
+    borderBottomColor: tokens.colors.purple,
   },
   tabText: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.semibold,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.semibold,
+    color: tokens.colors.textSecondary,
   },
   tabTextActive: {
-    color: tokens.color.purple,
+    color: tokens.colors.purple,
   },
   confirmationLabel: {
-    fontSize: tokens.typography.fontSize.sm,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textSecondary,
     marginVertical: tokens.spacing.md,
     textTransform: 'uppercase',
   },
   errorText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.redBrand,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.redBrand,
     marginTop: tokens.spacing.xs,
   },
   buttonContainer: {
@@ -323,8 +323,8 @@ const styles = StyleSheet.create({
     marginTop: tokens.spacing.md,
   },
   linkText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.purple,
-    fontWeight: tokens.typography.fontWeight.semibold,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.purple,
+    fontWeight: tokens.fontWeight.semibold,
   },
 });

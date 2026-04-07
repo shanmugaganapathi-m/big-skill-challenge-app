@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { ScrollView, View, Text, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import { DeviceFrame } from './DeviceFrame';
-import { PrimaryButton } from './PrimaryButton';
-import { Checkbox } from './Checkbox';
-import { ProgressBar } from './ProgressBar';
-import { Card } from './Card';
-import { Toast } from './Toast';
+import DeviceFrame from '../components/DeviceFrame';
+import PrimaryButton from '../components/PrimaryButton';
+import Checkbox from '../components/Checkbox';
+import ProgressBar from '../components/ProgressBar';
+import Card from '../components/Card';
+import Toast from '../components/Toast';
 
 /**
  * EligibilityScreen - ACTUAL DATA VERSION ✅
@@ -145,7 +145,7 @@ export const EligibilityScreen: React.FC<EligibilityScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.color.white,
+    backgroundColor: tokens.colors.white,
     padding: tokens.spacing.lg,
   },
   header: {
@@ -157,15 +157,15 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.md,
   },
   title: {
-    fontSize: tokens.typography.fontSize['2xl'],
-    fontWeight: tokens.typography.fontWeight.black,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize['2xl'],
+    fontWeight: tokens.fontWeight.black,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.sm,
     textAlign: 'center',
   },
   subtitle: {
-    fontSize: tokens.typography.fontSize.base,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.base,
+    color: tokens.colors.textSecondary,
     textAlign: 'center',
   },
   statusBox: {
@@ -175,41 +175,41 @@ const styles = StyleSheet.create({
     marginVertical: tokens.spacing.lg,
   },
   statusPending: {
-    backgroundColor: tokens.color.grayLight,
+    backgroundColor: tokens.colors.grayLight,
   },
   statusComplete: {
-    backgroundColor: tokens.color.purpleLight,
+    backgroundColor: tokens.colors.purpleLight,
   },
   statusText: {
-    fontSize: tokens.typography.fontSize.sm,
-    fontWeight: tokens.typography.fontWeight.semibold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.sm,
+    fontWeight: tokens.fontWeight.semibold,
+    color: tokens.colors.textPrimary,
     textAlign: 'center',
   },
   buttonContainer: {
     marginVertical: tokens.spacing.lg,
   },
   infoBox: {
-    backgroundColor: tokens.color.grayLight,
+    backgroundColor: tokens.colors.grayLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginTop: tokens.spacing.lg,
   },
   infoTitle: {
-    fontSize: tokens.typography.fontSize.sm,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.sm,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.xs,
   },
   infoText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
     lineHeight: 20,
   },
   footer: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
     textAlign: 'center',
     marginVertical: tokens.spacing.xl,
     fontStyle: 'italic',

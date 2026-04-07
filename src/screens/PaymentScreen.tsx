@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { ScrollView, View, Text, StyleSheet } from 'react-native';
 import { tokens } from '../core/tokens';
-import { DeviceFrame } from './DeviceFrame';
-import { PrimaryButton } from './PrimaryButton';
-import { InputField } from './InputField';
-import { ProgressBar } from './ProgressBar';
-import { Card } from './Card';
-import { Toast } from './Toast';
+import DeviceFrame from '../components/DeviceFrame';
+import PrimaryButton from '../components/PrimaryButton';
+import InputField from '../components/InputField';
+import ProgressBar from '../components/ProgressBar';
+import Card from '../components/Card';
+import Toast from '../components/Toast';
 
 /**
  * PaymentScreen - ACTUAL DATA VERSION ✅
@@ -202,7 +202,7 @@ export const PaymentScreen: React.FC<PaymentScreenProps> = ({
 const styles = StyleSheet.create({
   scrollView: {
     flex: 1,
-    backgroundColor: tokens.color.white,
+    backgroundColor: tokens.colors.white,
     padding: tokens.spacing.lg,
   },
   header: {
@@ -214,39 +214,39 @@ const styles = StyleSheet.create({
     marginBottom: tokens.spacing.sm,
   },
   competitionName: {
-    fontSize: tokens.typography.fontSize.base,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textPrimary,
+    fontSize: tokens.fontSize.base,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textPrimary,
     marginBottom: tokens.spacing.xs,
   },
   website: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
   },
   amountSection: {
     alignItems: 'center',
   },
   amountLabel: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
     marginBottom: tokens.spacing.sm,
     textTransform: 'uppercase',
-    fontWeight: tokens.typography.fontWeight.bold,
+    fontWeight: tokens.fontWeight.bold,
   },
   amountValue: {
-    fontSize: tokens.typography.fontSize['3xl'],
-    fontWeight: tokens.typography.fontWeight.black,
-    color: tokens.color.purple,
+    fontSize: tokens.fontSize['3xl'],
+    fontWeight: tokens.fontWeight.black,
+    color: tokens.colors.purple,
     marginBottom: tokens.spacing.sm,
   },
   amountDetail: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.textSecondary,
   },
   sectionTitle: {
-    fontSize: tokens.typography.fontSize.sm,
-    fontWeight: tokens.typography.fontWeight.bold,
-    color: tokens.color.textSecondary,
+    fontSize: tokens.fontSize.sm,
+    fontWeight: tokens.fontWeight.bold,
+    color: tokens.colors.textSecondary,
     marginBottom: tokens.spacing.lg,
     textTransform: 'uppercase',
   },
@@ -261,16 +261,16 @@ const styles = StyleSheet.create({
     marginVertical: tokens.spacing.lg,
   },
   securityBox: {
-    backgroundColor: tokens.color.purpleLight,
+    backgroundColor: tokens.colors.purpleLight,
     paddingVertical: tokens.spacing.md,
     paddingHorizontal: tokens.spacing.lg,
     borderRadius: tokens.radius.md,
     marginTop: tokens.spacing.lg,
   },
   securityText: {
-    fontSize: tokens.typography.fontSize.sm,
-    color: tokens.color.purple,
+    fontSize: tokens.fontSize.sm,
+    color: tokens.colors.purple,
     textAlign: 'center',
-    fontWeight: tokens.typography.fontWeight.semibold,
+    fontWeight: tokens.fontWeight.semibold,
   },
 });
