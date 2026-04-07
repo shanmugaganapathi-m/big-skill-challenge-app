@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo:*)",
+      "Bash(npx tsc:*)",
+      "Bash(sed:*)",
+      "Bash(find /outputs/ -name \"*_CORRECTED.tsx\")",
+      "Bash(ls /outputs/)",
+      "Bash(grep:*)"
+    ]
+  }
+}
